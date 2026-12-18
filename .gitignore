@@ -1,0 +1,11 @@
+# Build and dependency outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Environment and local files
+.env
+*.log
+.DS_Store
+Thumbs.db
